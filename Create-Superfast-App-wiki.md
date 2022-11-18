@@ -1,4 +1,4 @@
-Welcome to the Superfast wiki!
+Welcome to the Create Superfast App wiki!
 
 ## 起動方法
 
