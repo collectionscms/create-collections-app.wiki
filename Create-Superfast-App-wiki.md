@@ -4,7 +4,7 @@ Welcome to the Create Superfast App wiki!
 
 Superfast をクイックスタートさせるためのアプリです。
 
-## create-superfast-app のローカル起動方法
+## ローカル起動方法
 
 ~~~sh
 clone project
