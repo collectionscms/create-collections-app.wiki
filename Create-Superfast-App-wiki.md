@@ -1,10 +1,14 @@
 Welcome to the Create Superfast App wiki!
 
-## 起動方法
+## アプリの位置づけ
+
+Superfast をクイックスタートさせるためのアプリです。
+
+## create-superfast-app のローカル起動方法
 
 ~~~sh
 clone project
-cd superfast/
+cd create-superfast-app/
 
 npm run db schema:sync
 npm run dev
@@ -21,7 +25,8 @@ TBA
 
 ## npmへのアップロード方法
 
-1. `npm run compile` /dist が更新されていることを確認
+1. `npm run precompile` /dist が更新されていることを確認
+1. `npm run compile`
 1. `npm run postcompile` /dist にLICENSE, README.md 等のドキュメントがコピーされていることを確認
 1. `cd dist/`
 1. `npm publish`
