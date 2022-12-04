@@ -10,7 +10,6 @@ Superfast をクイックスタートさせるためのアプリです。
 clone project
 cd create-superfast-app/
 
-npm run db schema:sync
 npm run dev
 ~~~
 
