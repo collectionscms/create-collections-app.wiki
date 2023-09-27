@@ -19,8 +19,8 @@ TBA
 
 ## npm
 
-- [Superfast](https://www.npmjs.com/package/superfastcms)
-- [Create Superfast App](https://www.npmjs.com/package/create-superfast-app)
+- [Collections](https://www.npmjs.com/package/@collectionscms/collections)
+- [Create Collections App](https://www.npmjs.com/package/create-collections-app)
 
 ## npmへのアップロード方法
 
