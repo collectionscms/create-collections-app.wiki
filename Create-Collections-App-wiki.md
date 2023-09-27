@@ -2,13 +2,13 @@ Welcome to the Create Superfast App wiki!
 
 ## アプリの位置づけ
 
-Superfast をクイックスタートさせるためのアプリです。
+Collections をクイックスタートさせるためのアプリです。
 
 ## ローカル起動方法
 
 ~~~sh
 clone project
-cd create-superfast-app/
+cd create-collections-app/
 
 npm run dev
 ~~~
